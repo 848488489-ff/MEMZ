@@ -48,7 +48,7 @@
 |------|-------|
 | File name | `MEMZ.exe` |
 | Type | Malware (Trojan / Destructive Malware) |
-| Hash (MD5) | *(compute below, or use `certutil` / `sha256sum`)* |
+| SHA-256 | `a3d5715a81f2fbeb5f76c88c9c21eeee87142909716472f911ff6950c790c24d` |
 | Run environment | **Isolated VM only** |
 
 ---
